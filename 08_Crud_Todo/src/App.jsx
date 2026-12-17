@@ -71,7 +71,7 @@ const App = () => {
   };
   return (
     <>
-      <AddTodo handleAdd={handleAdd}   editValue={editvalue}/>
+      <AddTodo handleAdd={handleAdd} editValue={editvalue}/>
 
       <ListTodo todos={todos} 
       handledelete={handledelete}
